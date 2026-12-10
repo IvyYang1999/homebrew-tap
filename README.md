@@ -17,4 +17,4 @@ The app updates itself. `brew upgrade --cask transparent` also works.
 
 ## Maintaining
 
-On each release, set `version` and `sha256` in `Casks/transparent.rb` to the new DMG's (`shasum -a 256 Transparent-<version>.dmg`). The DMG is served at `https://transparent.vision/downloads/Transparent-<version>.dmg`.
+The app's release script sets `version`, `sha256` and `url` in `Casks/transparent.rb` to the new DMG's. Commit and push once the DMG is served at that address (`https://transparent.vision/downloads/Transparent-<version>.dmg`). By hand: `shasum -a 256 Transparent-<version>.dmg`.
