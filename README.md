@@ -3,8 +3,11 @@
 [Transparent](https://transparent.vision/) is a pane of glass for macOS that translates the text of whatever app is under it, in place.
 
 ```sh
+brew trust ivyyang1999/tap
 brew install --cask ivyyang1999/tap/transparent
 ```
+
+`brew trust` is needed once, from Homebrew 7 on, for any tap outside Homebrew's own; older versions do not have the command and can skip it.
 
 Requires macOS 15 or later (Apple silicon or Intel). The app needs an activation code, which is sold on [transparent.vision](https://transparent.vision/#code).
 
