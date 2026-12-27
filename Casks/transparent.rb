@@ -1,6 +1,6 @@
 cask "transparent" do
-  version "0.5.8"
-  sha256 "eaab4f9eea2e68a5d08c1d36f93f0d3f64730bf711acb0b10aa5d2426f3ee35c"
+  version "0.5.9"
+  sha256 "2b0fd8b81e38e204b50cdbc1cf359083f9ef346990051c9f2ca9e2f994c074ac"
 
   url "https://transparent.vision/downloads/Transparent-#{version}.dmg"
   name "Transparent"
